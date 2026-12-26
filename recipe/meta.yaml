@@ -3,7 +3,7 @@
 
 package:
   name: r-quanteda.textstats
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 36db8f7a19627983ceeefc726a3d7fe0e9ff5685597dab82e2354b4e255ff42f
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
